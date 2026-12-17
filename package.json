@@ -1,0 +1,28 @@
+{
+  "name": "vitrina",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Vitrina: SaaS de e-commerce multimarca (proyecto de práctica)",
+  "type": "module",
+  "scripts": {
+    "dev": "turbo run dev",
+    "build": "turbo run build",
+    "lint": "turbo run lint",
+    "typecheck": "turbo run typecheck"
+  },
+  "engines": {
+    "node": ">=20.19"
+  },
+  "devDependencies": {
+    "turbo": "^2.11.16",
+    "typescript": "^6"
+  },
+  "devEngines": {
+    "packageManager": {
+      "name": "pnpm",
+      "version": "12.29.0",
+      "onFail": "download"
+    }
+  },
+  "packageManager": "pnpm@12.29.0"
+}
