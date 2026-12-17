@@ -1,11 +1,13 @@
 {
-  "name": "web",
-  "version": "0.1.0",
+  "name": "@vitrina/web",
+  "version": "0.0.0",
   "private": true,
   "scripts": {
-    "dev": "next dev",
+    "dev": "next dev --port 3000",
     "build": "next build",
-    "start": "next start"
+    "start": "next start --port 3000",
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit"
   },
   "dependencies": {
     "next": "16.5.2",
@@ -16,8 +18,10 @@
     "@types/node": "^20",
     "@types/react": "^19",
     "@types/react-dom": "^19",
+    "@vitrina/eslint-config": "workspace:*",
+    "@vitrina/typescript-config": "workspace:*",
     "babel-plugin-react-compiler": "1.0.0",
-    "typescript": "^5"
-  },
-  "packageManager": "pnpm@12.29.0"
+    "eslint": "^10.17.0",
+    "typescript": "^6"
+  }
 }

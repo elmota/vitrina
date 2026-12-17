@@ -7,7 +7,6 @@ export default [
   {
     languageOptions: { globals: { ...globals.node } },
     rules: {
-      "@typescript-eslint/consistent-type-imports": "off",
       "@typescript-eslint/no-explicit-any": "warn",
     },
   },
