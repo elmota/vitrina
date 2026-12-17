@@ -9,3 +9,6 @@ coverage
 .DS_Store
 *.log
 *.tsbuildinfo
+.env
+# Cliente de Prisma generado
+apps/api/src/generated/
