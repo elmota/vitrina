@@ -1,0 +1,9 @@
+{
+  "extends": "@vitrina/typescript-config/nestjs.json",
+  "compilerOptions": {
+    "rootDir": ".",
+    "outDir": "./dist",
+    "strictPropertyInitialization": false,
+    "types": ["vitest/globals", "node"]
+  }
+}

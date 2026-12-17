@@ -7,11 +7,9 @@
     "types": ["node"],
     "experimentalDecorators": true,
     "emitDecoratorMetadata": true,
-    "isolatedModules": false,
     "declaration": true,
     "sourceMap": true,
     "removeComments": true,
-    "incremental": true,
-    "outDir": "./dist"
+    "incremental": true
   }
 }
