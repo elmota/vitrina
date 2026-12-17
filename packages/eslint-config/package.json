@@ -1,0 +1,13 @@
+{
+  "name": "@vitrina/eslint-config",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Configuraciones de ESLint compartidas por las apps de Vitrina",
+  "type": "module",
+  "files": ["base.js", "next.js", "nest.js"],
+  "exports": {
+    "./base": "./base.js",
+    "./next": "./next.js",
+    "./nest": "./nest.js"
+  }
+}

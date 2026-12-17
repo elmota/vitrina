@@ -1,0 +1,12 @@
+{
+  "name": "@vitrina/typescript-config",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Configuraciones de TypeScript compartidas por las apps de Vitrina",
+  "files": ["base.json", "nextjs.json", "nestjs.json"],
+  "exports": {
+    "./base.json": "./base.json",
+    "./nextjs.json": "./nextjs.json",
+    "./nestjs.json": "./nestjs.json"
+  }
+}
