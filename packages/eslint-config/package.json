@@ -4,10 +4,21 @@
   "private": true,
   "description": "Configuraciones de ESLint compartidas por las apps de Vitrina",
   "type": "module",
-  "files": ["base.js", "next.js", "nest.js"],
+  "files": [
+    "base.js",
+    "next.js",
+    "nest.js"
+  ],
   "exports": {
     "./base": "./base.js",
     "./next": "./next.js",
     "./nest": "./nest.js"
+  },
+  "dependencies": {
+    "@eslint/js": "^10.0.1",
+    "eslint": "^10.17.0",
+    "eslint-config-next": "^16.5.2",
+    "globals": "^17.15.0",
+    "typescript-eslint": "^8.76.0"
   }
 }
